@@ -156,6 +156,17 @@ function updateWav(image) {
 
 // ---------- page ----------
 function initPatcher() {
+  const projects = $('projects-menu');
+  document.addEventListener('click', event => {
+    if (projects.open && !projects.contains(event.target)) projects.open = false;
+  });
+  projects.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && projects.open) {
+      projects.open = false;
+      projects.querySelector('summary').focus();
+    }
+  });
+
   const remixes = (window.MGMOD_REMIXES || []).filter(r=>r.name==='full');
   const select = $('remix');
   for (const r of remixes) {
