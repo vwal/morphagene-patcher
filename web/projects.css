@@ -28,26 +28,12 @@
   box-shadow: 0 5px 16px #0002;
   font-size: 14px;
 }
-.project-links a, .project-upcoming {
+.project-links a {
   display: block;
   padding: 10px;
 }
 .project-links a:hover, .project-links a:focus-visible {
   background: var(--green-light);
-}
-.project-upcoming {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-.project-upcoming small {
-  padding: 2px 6px;
-  border: 1px solid currentColor;
-  border-radius: 4px;
-  color: var(--muted);
-  font-weight: 600;
 }
 @media (max-width: 520px) {
   .site-header { flex-wrap: wrap; gap: 0 12px; padding: 10px 0; }
