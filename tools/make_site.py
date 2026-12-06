@@ -397,6 +397,7 @@ project_menu = '''<details class="projects-menu" id="projects-menu">
   <a href="https://vwal.github.io/seal-eggs-redux/" target="_blank" rel="noopener noreferrer">Sealegs mod <span aria-hidden="true">↗</span></a>
   <a href="https://vwal.github.io/bitbox-mkii-patcher/" target="_blank" rel="noopener noreferrer">Bitbox MkII mod <span aria-hidden="true">↗</span></a>
   <a href="https://vwal.github.io/assimil8or-patcher/" target="_blank" rel="noopener noreferrer">Assimil8or mod <span aria-hidden="true">↗</span></a>
+  <a href="https://vwal.github.io/a8-vinculum/" target="_blank" rel="noopener noreferrer">A8 Vinculum <span aria-hidden="true">↗</span></a>
 </nav>
 </details>'''
 theme_toggle = '''<button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-label="Night mode" aria-checked="false" title="Switch to night mode" hidden><svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.7 13.2A8.8 8.8 0 0 1 10.8 3.3a8.8 8.8 0 1 0 9.9 9.9Z"/></svg><span id="theme-label">Day</span></button>'''
